@@ -30,9 +30,7 @@ public class HapifyMeLoginTest extends BaseTest {
         String username = System.getenv("HAPIFY_USER");
         String password = System.getenv("HAPIFY_PASS");
 
-//        String username = "test_automat";
-//        String password = "Password@123";
-//        mvn clean test -Dtest=ro.hapifyme.tests.HapifyMeLoginTest
+        // Rulare doar a acestui test: mvn clean test -Dtest=ro.hapifyme.tests.HapifyMeLoginTest
 
         // Pas 1: Actiunea
         Response response = performLogin(username, password);

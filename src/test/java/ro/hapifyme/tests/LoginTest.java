@@ -38,6 +38,6 @@ public class LoginTest extends BaseTest {
 
         Assert.assertEquals(response.getStatusCode(), 200);
         // Test
-//        git push origin main && git push gitlab main
+//        git push origin main; git push gitlab main
     }
 }

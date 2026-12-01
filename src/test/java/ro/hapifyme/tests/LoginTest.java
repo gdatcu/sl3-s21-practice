@@ -9,6 +9,7 @@ import org.testng.annotations.Test;
  * Capitolul 1.4, Pasul 2: Utilizare Log4j in LoginTest.
  * Exercitiile 1.1 si 1.2 se fac in src/test/resources/log4j2.xml.
  */
+
 public class LoginTest extends BaseTest {
 
     @Test
@@ -36,5 +37,7 @@ public class LoginTest extends BaseTest {
         }
 
         Assert.assertEquals(response.getStatusCode(), 200);
+        // Test
+//        git push origin main && git push gitlab main
     }
 }

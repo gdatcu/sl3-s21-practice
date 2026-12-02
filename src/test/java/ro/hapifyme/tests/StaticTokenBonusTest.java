@@ -52,6 +52,8 @@ public class StaticTokenBonusTest extends BaseTest {
                 .statusCode(200);
     }
 
+    // tests for GH, GL, Jenkins
+
     private static String prefix(String token) {
         return token == null ? "null" : token.substring(0, Math.min(10, token.length()));
     }
